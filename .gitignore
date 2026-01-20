@@ -1,0 +1,52 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.log
+*.tmp
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# React / Node
+node_modules/
+build/
+dist/
+.npm/
+
+# IDE
+.idea/
+*.iml
+.vscode/settings.json
+*.swp
+*.swo
+
+# Environment files (IMPORTANT: never commit secrets!)
+.env
+*.env
+.env.local
+.env.*.local
+
+# Uploads folder (user uploaded files)
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+npm-debug.log*
